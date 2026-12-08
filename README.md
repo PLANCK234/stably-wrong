@@ -7,12 +7,12 @@
 **Guofu Tang · Jiaxing Lai** — The Hong Kong University of Science and Technology (Guangzhou)
 
 [![Project page](https://img.shields.io/badge/project-page-2f6fde.svg)](https://planck234.github.io/stably-wrong/)
-[![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](texflux/paper/main.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.08166-b31b1b.svg)](https://arxiv.org/abs/2612.08166)
 [![Pre-registered](https://img.shields.io/badge/validation-pre--registered-0a7bbb.svg)](texflux/preregistration/)
 [![Lean 4](https://img.shields.io/badge/proofs-Lean%204-6f42c1.svg)](formal/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
-**[Project page](https://planck234.github.io/stably-wrong/)** — animated comparison, interactive lab, experiment explorer, Lean proof browser
+**[Paper (arXiv)](https://arxiv.org/abs/2612.08166)** · **[PDF](https://arxiv.org/pdf/2612.08166)** · **[Project page](https://planck234.github.io/stably-wrong/)** — animated comparison, interactive lab, experiment explorer, Lean proof browser
 
 <img src="texflux/figures/fig_teaser.png" width="52%">
 
@@ -144,11 +144,12 @@ The paper's appendix maps the experiment names to the code identifiers (E6, val6
 ## Citation
 
 ```bibtex
-@misc{tang2026stablywrong,
-  title  = {Stably Wrong: Temporal Filtering Stabilises Hallucination in Generative Video Super-Resolution},
-  author = {Tang, Guofu and Lai, Jiaxing},
-  year   = {2026},
-  url    = {https://github.com/PLANCK234/stably-wrong}
+@article{tang2026stablywrong,
+  title   = {Stably Wrong: Temporal Filtering Stabilises Hallucination in Generative Video Super-Resolution},
+  author  = {Tang, Guofu and Lai, Jiaxing},
+  journal = {arXiv preprint arXiv:2612.08166},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.08166}
 }
 ```
 
